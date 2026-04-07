@@ -200,10 +200,10 @@ Settings are accessible from any sensor screen without interrupting monitoring o
 
 | Page | Line 1 | Line 2 |
 |---|---|---|
-| Health | `Health: 85%` | `Cond: NORMAL` |
-| Vibration | `VIB  1.04g` | `BASE 1.04g` |
-| Temperature | `TEMP  72.5F` | `BASE  71.2F` |
-| Humidity | `HUM   48.0%` | `BASE  45.0%` |
+| Health | `Health: X%` | `Cond: NORMAL` |
+| Vibration | `VIB  Xg` | `BASE Xg` |
+| Temperature | `TEMP  XX.XF` | `BASE  XX.XF` |
+| Humidity | `HUM   XX.X%` | `BASE  XX.X%` |
 
 ---
 
