@@ -70,14 +70,7 @@ D2   Buzzer
 D3   RGB Red (PWM)
 D4   RGB Green
 D5   RGB Blue (PWM)
-D6   LCD VO contrast (PWM, 125)
-D7   LCD EN
-D8   LCD D4
-D9   LCD D5
-D10  LCD D6
-D11  LCD D7
 D12  IR receiver
-A2   LCD RS
 A3   DHT11 data
 A4   MPU-6050 SDA (hardware I2C)
 A5   MPU-6050 SCL (hardware I2C)
